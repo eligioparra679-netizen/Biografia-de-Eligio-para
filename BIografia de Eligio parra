@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografía de Eligio Parra</title>
+</head>
+<body>
+
+    <!-- PASO 1: Cabecera principal de la página -->
+    <header>
+        <h1>Biografía de Eligio Parra</h1>
+        <p>Estudiante de Programación y Diseño de Software</p>
+    </header>
+
+    <hr>
+
+    <!-- PASO 2: Sección de Introducción y Presentación -->
+    <section>
+        <h2>1. Presentación Personal</h2>
+        <p>¡Hola! Mi nombre es Eligio Parra, y actualmente me encuentro cursando la carrera de Programación y Diseño de Software. Desde siempre me ha fascinado la tecnología y cómo el código puede transformar ideas abstractas en herramientas funcionales que mejoran la vida de las personas. Esta página web representa mi proyecto biográfico estructurado con HTML.</p>
+    </section>
+
+    <!-- PASO 3: Sección de Habilidades Técnicas (Listas) -->
+    <section>
+        <h2>2. Habilidades y Conocimientos</h2>
+        <p>Durante mi formación en el desarrollo de software, he comenzado a familiarizarme con las siguientes tecnologías y conceptos:</p>
+        
+        <h3>Lenguajes y Tecnologías:</h3>
+        <ul>
+            <li><strong>HTML5:</strong> Estructuración semántica de páginas web.</li>
+            <li><strong>Git y GitHub:</strong> Control de versiones y colaboración (conceptos básicos).</li>
+            <li><strong>Lógica de Programación:</strong> Algoritmos, pseudocódigo y diagramas de flujo.</li>
+        </ul>
+
+        <h3>Herramientas de Diseño y Desarrollo:</h3>
+        <ol>
+            <li>Visual Studio Code (Editor de código principal).</li>
+            <li>Figma (Para prototipado y diseño de interfaces).</li>
+            <li>Navegadores web (Chrome, Firefox, Edge) para pruebas y depuración.</li>
+        </ol>
+    </section>
+
+    <!-- PASO 4: Sección de Proyectos Académicos (Tablas) -->
+    <section>
+        <h2>3. Proyectos Académicos</h2>
+        <p>A continuación, presento una tabla resumen con los proyectos que he desarrollado en mi etapa de formación:</p>
+        
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nombre del Proyecto</th>
+                    <th>Tecnología Utilizada</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Página de Biografía Personal</td>
+                    <td>HTML5 Puro</td>
+                    <td>Completado</td>
+                </tr>
+                <tr>
+                    <td>Calculadora de Consola</td>
+                    <td>Lógica de Programación</td>
+                    <td>En Desarrollo</td>
+                </tr>
+                <tr>
+                    <td>Prototipo de App Móvil</td>
+                    <td>Figma</td>
+                    <td>Planificación</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- PASO 5: Sección de Metas y Objetivos -->
+    <section>
+        <h2>4. Metas Profesionales</h2>
+        <p>Mi objetivo a corto plazo es dominar por completo el desarrollo frontend (HTML, CSS y JavaScript) para luego especializarme en la arquitectura de software y diseño de experiencia de usuario (UX/UI). Creo firmemente que un buen programador no solo escribe código que funciona, sino que también comprende las necesidades del usuario final.</p>
+        
+        <blockquote>
+            "El código limpio siempre parece que fue escrito por alguien que se preocupa." — <em>Michael Feathers</em>
+        </blockquote>
+    </section>
+
+    <hr>
+
+    <!-- PASO 6: Pie de Página -->
+    <footer>
+        <p>&copy; 2023 Eligio Parra. Todos los derechos reservados.</p>
+        <p>Contacto: <a href="mailto:eligio.parra@ejemplo.com">eligio.parra@ejemplo.com</a></p>
+    </footer>
+
+</body>
+</html>
